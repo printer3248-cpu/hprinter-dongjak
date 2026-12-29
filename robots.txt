@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://dongjak.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:7773a382cab5983328ec7fb8f19c90b96a37489dcd15e9bc133a786b498f1d0d:i3Hu0ijEVrd9Rc8kwQ372g==
